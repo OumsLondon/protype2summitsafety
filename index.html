@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Summit Safety Ltd</title>
+  <link rel="icon" href="assets/logo.jpg">
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+<header class="nav">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">
+      <img src="assets/logo.jpg" alt="Summit Safety logo">
+      <span>SUMMIT <em>SAFETY</em></span>
+    </a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="platform.html">Summit Sentinel</a>
+      <a href="pricing.html">Pricing</a>
+      <a class="btn" href="contact.html">Book a demo</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-content container">
+    <span class="pill">Architecting the future of healthcare safety</span>
+    <h1>Make compliance <span class="accent">simple</span>, auditable & proactive</h1>
+    <p>We combine elite human expertise with <strong>Summit Sentinel</strong> — our AI‑driven platform — to help UK healthcare providers excel in CQC compliance, health & safety, and fire safety.</p>
+    <div class="cta">
+      <a class="btn solid" href="contact.html">Book a demo</a>
+      <a class="btn outline" href="platform.html">Explore the platform</a>
+    </div>
+    <ul class="ticks">
+      <li>• CQC‑native design</li>
+      <li>• Real‑time assurance</li>
+      <li>• Predictive analytics</li>
+    </ul>
+  </div>
+  <div class="hero-dash container">
+    <div class="kpis">
+      <div class="card">
+        <div class="label">Compliance score</div>
+        <div class="value">98.4 <span>/100</span></div>
+        <div class="bar"><div style="width:88%"></div></div>
+      </div>
+      <div class="card">
+        <div class="label">Incidents (7d)</div>
+        <div class="value small">3 <span class="delta">(-2)</span></div>
+        <svg viewBox="0 0 100 32" class="spark"><polyline fill="none" stroke="{brand_red}" stroke-width="3" points="0,28 12,26 20,20 28,22 40,14 52,18 64,10 76,12 88,8 100,6"/></svg>
+      </div>
+      <div class="card">
+        <div class="label">Training completion</div>
+        <div class="value small green">92%</div>
+        <div class="bar green"><div style="width:92%"></div></div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <div class="label">Risk heat map</div>
+        <div class="heat">
+          <!-- 18 cells -->
+          <i class="h2"></i><i class="h2"></i><i class="h1"></i><i class="h3"></i><i class="h2"></i><i class="h1"></i>
+          <i class="h1"></i><i class="h1"></i><i class="h0"></i><i class="h2"></i><i class="h2"></i><i class="h1"></i>
+          <i class="h0"></i><i class="h0"></i><i class="h1"></i><i class="h1"></i><i class="h2"></i><i class="h2"></i>
+        </div>
+      </div>
+      <div class="card">
+        <div class="label">Sites status</div>
+        <ul class="sites">
+          <li><span>Royal Infirmary</span><b class="good">Good</b></li>
+          <li><span>Parkside Clinic</span><b class="warn">Attention</b></li>
+          <li><span>North Hub</span><b class="good">Good</b></li>
+          <li><span>Elm Ward</span><b class="monitor">Monitor</b></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="foot-brand">
+      <img src="assets/logo.jpg" alt="Summit Safety logo">
+      <div>
+        <div class="title">SUMMIT <em>SAFETY</em></div>
+        <div class="small">© {year} Summit Safety Ltd. All rights reserved.</div>
+      </div>
+    </div>
+    <div class="links">
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="platform.html">Platform</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+<script>document.body.innerHTML = document.body.innerHTML.replace('{year}', new Date().getFullYear())</script>
+</body>
+</html>
